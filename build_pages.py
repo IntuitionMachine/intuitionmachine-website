@@ -1805,16 +1805,6 @@ BOOKS_DATA = [
      "Book", "$9.99+",
      "Strategy, methodology and patterns for putting deep learning to work — the field "
      "guide behind the pattern-language lineage."),
-    ("arbitrage", "arbitrage.jpg",
-     "The Artificial Intelligence Arbitrage Playbook",
-     "Book", "$100",
-     "A generative pattern language for finding and capturing value where reality shifts "
-     "faster than prices, rules and business models can adjust."),
-    ("friction", "friction.jpg",
-     "The Friction Calculus",
-     "Book", "$9.95",
-     "What enterprise leaders get wrong about AI: generating content is cheap, verifying it "
-     "is not — and that asymmetry is the whole game."),
     ("survival", "survival.jpg",
      "The Survival Guide for The AI Singularity",
      "Book", "$10",
