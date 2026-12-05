@@ -1841,6 +1841,14 @@ Align formal notations and domain-specific languages to the way models actually 
 
 $20 [Get it →](https://intuitionmachine.gumroad.com/l/notation)
 
+Pattern Language
+
+### [The Invisible Machinery](https://intuitionmachine.gumroad.com/l/invisible)
+
+Category theory and the art of software abstractions — composition laws in plain Python that seal the leaks where working components break when wired together.
+
+$9.99 [Get it →](https://intuitionmachine.gumroad.com/l/invisible)
+
 Book
 
 ### [Quaternion Process Theory of Cognition](https://intuitionmachine.gumroad.com/l/processoriented)

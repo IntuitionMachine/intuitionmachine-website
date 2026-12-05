@@ -1783,6 +1783,11 @@ BOOKS_DATA = [
      "Pattern Language", "$20",
      "Align formal notations and domain-specific languages to the way models actually "
      "reason, instead of fighting their biases."),
+    ("invisible", "invisible.jpg",
+     "The Invisible Machinery",
+     "Pattern Language", "$9.99",
+     "Category theory and the art of software abstractions — composition laws in plain "
+     "Python that seal the leaks where working components break when wired together."),
     # Quaternion Process Theory
     ("processoriented", "processoriented.jpg",
      "Quaternion Process Theory of Cognition",
